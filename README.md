@@ -3,7 +3,8 @@
 CEO at MRD / Outside Director at Kawamura International
 
 Building **[LDX hub](https://gw.portal.ldxhub.io)** — an AI document processing platform
-(structured extraction, translation refinement, OCR, document conversion).
+(structured extraction, vision document analysis, translation refinement, OCR,
+document conversion, speech-to-text, text-to-speech).
 Solo: design, code, and operations.
 
 Writing about LLM systems, API design, and the boring decisions
